@@ -64,13 +64,17 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Locus Biosciences is a company surfaced via the API Evangelist harvest backlog (source: secondary-market) and added to the network as a stub for full-pipeline profiling.
+Locus Biosciences develops precision bacteriophage therapies powered by intelligent automation to treat bacterial infections and immunology disorders. Leveraging its award‑winning manufacturing facility in North Carolina, the company engineers custom phage products for resistant pathogens, offering innovative solutions for infectious disease, pneumonia, and ophthalmic infections. The platform integrates AI‑designed phage design, rapid development pipelines, and clinical collaborations to address unmet medical needs across a range of bacterial challenges.
 
-**Areas:** Company
+**Areas:** Biotechnology · Therapeutics · Bacteriophage · Precision Medicine · AI · Company
 
 ## Locus Biosciences on APIs.io
 
 Everything profiled for Locus Biosciences is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/locus-biosciences/](https://apis.io/providers/locus-biosciences/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [Locus Biosciences API](https://apis.io/apis/locus-biosciences/locus-biosciences-api/) — API documented on the developer portal but no machine‑readable contract was found.
 
 ### Published properties
 
@@ -86,20 +90,22 @@ Authentication, trust centre, and vulnerability disclosure.
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-- [Website](https://www.nasdaqprivatemarket.com/)
+- [Website](https://www.locus-bio.com)
+- [Documentation](https://dev.locus-bio.com/)
+- [Privacy policy](https://www.locus-bio.com/privacy-policy/)
 
 ## API Evangelist rating
 
-**Kin Score 0.4** — minimal · rubric 0.30.0 · scored 2026-12-06
+**Kin Score 9.8** — minimal · rubric 0.30.0 · scored 2026-12-19
 
 | Facet | Score |
 |---|---|
-| Discoverability | 26.8 |
+| Discoverability | 60.7 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
 | Operational transparency | 0.0 |
-| Developer ergonomics | 0.0 |
-| Access clarity | 0.0 |
+| Developer ergonomics | 19.0 |
+| Access clarity | 8.5 |
 
 **Agent readiness 0.0** — human-only
 
@@ -132,7 +138,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Markdown Negotiation | na |
 | Unattended Agent Grants | na |
 
-**Regulatory alignment 0.0** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 3.6** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/locus-biosciences/](https://apis.io/providers/locus-biosciences/).
 
